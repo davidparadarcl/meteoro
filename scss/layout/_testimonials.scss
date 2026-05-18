@@ -1,0 +1,29 @@
+.testimonials {
+  padding: 5rem 0;
+}
+
+.testimonial-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.testimonial-card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: $border-radius;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: $shadow-soft;
+}
+
+.testimonial-card strong {
+  display: block;
+  margin-top: 1.5rem;
+  color: $color-neutral;
+}
+
+@include respond(md) {
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+}

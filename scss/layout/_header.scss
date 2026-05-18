@@ -1,0 +1,44 @@
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.header-inner {
+    @include flex-center(row, space-between, center);
+    padding: 1rem 0;
+}
+
+.brand {
+    color: $color-primary;
+    font-size: 1.3rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+}
+
+.main-nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.main-nav a {
+    color: $color-neutral;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+@include respond(md) {
+    .header-inner {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .main-nav {
+        width: 100%;
+        justify-content: center;
+        gap: 1rem;
+    }
+}

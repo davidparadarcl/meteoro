@@ -1,0 +1,23 @@
+.cta-panel {
+  padding: 4rem 0;
+  background: linear-gradient(135deg, $color-primary 0%, $color-secondary 100%);
+  color: #ffffff;
+  border-radius: $border-radius;
+  margin: 4rem 0;
+}
+
+.cta-content {
+  @include flex-center(row, space-between, center);
+  gap: 1.5rem;
+}
+
+.cta-panel h2 {
+  max-width: 28rem;
+}
+
+@include respond(md) {
+  .cta-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}

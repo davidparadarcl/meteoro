@@ -1,0 +1,32 @@
+.container {
+  width: min(100%, $max-width);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f8f9ff 0%, #ffffff 100%);
+}
+
+button,
+a.btn {
+  font: inherit;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 0.8rem;
+  color: $color-accent;
+  margin-bottom: 1rem;
+}
+
+.section-heading {
+  margin-bottom: 3rem;
+}
+
+.section-heading h2 {
+  font-size: clamp(2rem, 2.5vw, 3.25rem);
+  max-width: 720px;
+}

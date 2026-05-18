@@ -1,0 +1,16 @@
+.btn {
+  @include button-style($color-neutral, #ffffff);
+}
+
+.btn-primary {
+  @include button-style($color-primary, #ffffff);
+}
+
+.btn-secondary {
+  @include button-style($color-soft, $color-neutral);
+  box-shadow: none;
+  &:hover,
+  &:focus {
+    background-color: darken($color-soft, 4%);
+  }
+}
